@@ -27,6 +27,12 @@
 | [proxy-resource-hub](https://github.com/socks5ip/proxy-resource-hub) | Python | 代理IP资源与检测脚本库 |
 | [awesome-proxy-providers](https://github.com/socks5ip/awesome-proxy-providers) | 清单 | 代理IP / 住宅IP 服务商精选清单与横向对比（附最新邀请码） |
 
+## 🧩 浏览器扩展（免费 · Chrome / Edge）
+
+| 扩展 | 安装 | 说明 |
+|---|---|---|
+| **IP地址查询 - 我的IP/归属地/运营商** | [Chrome 应用商店](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk) | 点一下看出口 IP、归属地、ASN 与运营商，识别住宅/机房 IP，两条出口对照，右键查任意 IP，可选常驻小窗。说明、截图与更新记录：[ip-address-lookup-extension](https://github.com/socks5ip/ip-address-lookup-extension) |
+
 ## 📊 开放数据（CC0，可自由引用）
 
 | 项目 | 获取 | 说明 |
@@ -69,6 +75,7 @@ GitHub 在国内访问不稳，全部开源资产已同步到国内镜像，内�
 | 官网 / Website | <https://socks5ip.com.cn/> —— 24 家代理IP平台横向比价 · 免费 IP 质量检测 · 全平台客户端配置教程 |
 | 价格中心 / Pricing center | <https://socks5ip.com.cn/jiagezhongxin/> |
 | 免费 IP 检测 / Free IP check | <https://socks5ip.com.cn/ip-check/> |
+| 浏览器扩展 / Browser extension | [Chrome](https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc) ｜ [Edge](https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnklhhcjjmnckkk) —— 查我的IP、归属地、ASN 与机房/住宅判定 |
 | 客服微信 / WeChat | **17720135827**（同 QQ 878989347） |
 | 用户 QQ 群 / QQ group | **1045307809** |
 | 邮箱 / Email | **878989347@qq.com** |
